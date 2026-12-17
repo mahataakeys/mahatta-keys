@@ -1,6 +1,6 @@
-// Mahatta Keys V0.7 — app shell only; financial data stays in browser storage.
+// Mahatta Keys V1.0 RC1 — app shell only; financial data stays in browser storage.
 const PREFIX='mahatta-shell:'+self.registration.scope+':';
-const CACHE=PREFIX+'v07-ad0d71860402', ASSETS=["./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable.png"];
+const CACHE=PREFIX+'v10rc1-d61760e9149a', ASSETS=["./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable.png"];
 const INDEX=new URL('./index.html',self.registration.scope).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
