@@ -1,0 +1,293 @@
+Mahatta Keys Manager V1.0 RC3 — قائمة الأصناف المدمجة
+هذا الملف تحديث للنسخة الحالية، وليس تطبيقاً مستقلاً.
+
+KD — 167 صنف
+• KD DZ-ZB15-3 (NO SHELL) — Volkswagen / Audi / Škoda / SEAT — VAG 5C style
+• KD DZ-ZB15-4 (NO SHELL) — Volkswagen / Audi / Škoda / SEAT — VAG 5C style
+• KD ZB01-4 — Audi
+• KD ZB02-3 — BMW
+• KD ZB02-4 — BMW
+• KD ZB03-3 — Nissan / Infiniti
+• KD ZB03-4 — Nissan / Infiniti
+• KD ZB03-5 — Nissan / Infiniti
+• KD ZB05-5 — Cadillac / GM style — catalogue references conflict with Opel / Chevrolet
+• KD ZB06-4 — Unconfirmed — conflicting references (Suzuki / Ferrari / Alfa Romeo)
+• KD ZB07-5 — Cadillac / GM
+• KD ZB08-3 — Audi / Ford style
+• KD ZB08-4 — Audi
+• KD ZB09 (AD) (NO SHELL) — Audi
+• KD ZB10-2 — Honda / Acura
+• KD ZB10-3 — Honda / Acura
+• KD ZB10-4 (SLIDE DOOR) — Honda / Acura
+• KD ZB10-4 (START) — Honda / Acura
+• KD ZB10-5 — Honda / Acura
+• KD ZB11-3 (BZ) — Mercedes-Benz
+• KD ZB12-3 — Ford
+• KD ZB12-4 — Ford
+• KD ZB13 (NO SHELL) — Ford — style association; verify
+• KD ZB14-4 — Acura
+• KD ZB15-3 — Volkswagen / Škoda / SEAT — VAG style
+• KD ZB16-5 — Alfa Romeo
+• KD ZB17-3 — Volkswagen / Škoda / SEAT — MQB style
+• KD ZB17-5 (NO SHELL) — Volkswagen / Škoda / SEAT — MQB style
+• KD ZB18-5 — Dodge / RAM
+• KD ZB19 (NEW) — Porsche
+• KD ZB19-3 — Porsche
+• KD ZB21-4 — Ford
+• KD ZB21-5 — Ford
+• KD ZB22-3 — Buick / GM
+• KD ZB22-4 — Buick / GM
+• KD ZB22-5 — Buick / GM
+• KD ZB23 (NO SHELL) — BMW
+• KD ZB24-5 — Jaguar / Land Rover
+• KD ZB25-3 (NEW) — Volkswagen / Škoda / SEAT — Golf 8 style
+• KD ZB25-4 (NEW) — Volkswagen / Škoda / SEAT
+• KD ZB26-3 — Audi
+• KD ZB26-4 — Audi
+• KD ZB27-4 — Chrysler
+• KD ZB28-3 — Hyundai / Kia
+• KD ZB28-4 — Hyundai / Kia
+• KD ZB29-3 — Mercedes-Benz
+• KD ZB29-4 — Mercedes-Benz
+• KD ZB30 (NO SHELL) — Mercedes-Benz
+• KD ZB31 — Mercedes-Benz
+• KD ZB32-4 — Chevrolet
+• KD ZB33-3 — Hyundai
+• KD ZB33-3 (NO SHELL) — Hyundai
+• KD ZB33-4 — Hyundai
+• KD ZB33-4 (NO SHELL) — Hyundai
+• KD ZB34-5 — Jeep / Chrysler / Dodge
+• KD ZB35-2 — Toyota
+• KD ZB35-3 — Toyota
+• KD ZB35-4 — Toyota
+• KD ZB35-5 — Toyota
+• KD ZB35-5-ARA — Toyota
+• KD ZB36-2 — Toyota
+• KD ZB36-3 — Toyota
+• KD ZB36-4 — Toyota
+• KD ZB37-3 — Volkswagen — Passat style
+• KD ZB39-4 — Hyundai
+• KD ZB40-4 — Chrysler
+• KD ZB41-4 — Subaru
+• KD ZB42-3 — Lexus
+• KD ZB42-4 — Lexus
+• KD ZB44-3 (NO SHELL) — Mazda
+• KD ZB44-4 (NO SHELL) — Mazda
+• KD ZB44-5 (NO SHELL) — Mazda
+• KD ZB45-3 (BLACK) — Geely
+• KD ZB45-4 (BLACK) — Geely
+• KD ZB46-2 — Honda
+• KD ZB46-3 (TRUNK) — Honda
+• KD ZB46-3 (START) — Honda
+• KD ZB46-4 (SLIDE DOOR) — Honda
+• KD ZB46-4 (START) — Honda
+• KD ZB46-5 — Honda
+• KD ZB46-6 — Honda
+• KD ZB47-3 — Unconfirmed — universal / vehicle style not verified
+• KD ZB50-2 — Honda motorcycle
+• KD ZB51-3 — Honda motorcycle
+• KD ZB61-4 — Ferrari
+• KD ZB63-2 — Unconfirmed — universal / vehicle style not verified
+• KD ZB63-3 — Unconfirmed — universal / vehicle style not verified
+• KD ZB64-4 — Great Wall / Haval
+• KD ZB65-3 — Mitsubishi
+• KD ZB65-4 — Mitsubishi
+• KD ZB66-3 — Peugeot / Citroën — PSA style
+• KD ZB68-4 (NO SHELL) — BYD
+• KD ZB69-4 (NO SHELL) — Geely
+• KD ZB71-4 (AMBER YELLOW) — Universal / supercar style — exact vehicle not verified
+• KD ZB72-4 — Hyundai
+• KD ZB72-5 — Hyundai
+• KD ZB72-6 — Hyundai
+• KD ZB72-7 — Hyundai
+• KD ZB72-7 (NO SHELL) — Hyundai
+• KD ZB73-3 — Hyundai
+• KD ZB73-4 — Hyundai
+• KD ZB73-5 — Hyundai
+• KD ZB73-5-ARA — Hyundai
+• KD ZB74-3 — Porsche
+• KD ZB202-3 — Volkswagen / VAG
+• KD ZB202-4 — Volkswagen / VAG
+• KD TB01-2 — Toyota / Lexus — 8A style
+• KD TB01-3 — Toyota / Lexus — 8A style
+• KD TB01-3 (ONLY PCB) — Toyota / Lexus — 8A style
+• KD TB01-4 — Toyota / Lexus — 8A style
+• KD TB01-4 (ONLY PCB) — Toyota / Lexus — 8A style
+• KD TB01-4 (SLIDE DOOR) — Toyota / Lexus — 8A style
+• KD TB01-5 — Toyota / Lexus — 8A style
+• KD TB01-5 (ONLY PCB) — Toyota / Lexus — 8A style
+• KD TB01-6 — Toyota / Lexus — 8A style
+• KD TB01-6 (ONLY PCB) — Toyota / Lexus — 8A style
+• KD TB01-6 (NEW) — Toyota / Lexus — 8A style
+• KD TB02-3 (ONLY PCB) — Lexus — 8A style
+• KD TB02-4 (ONLY PCB) — Lexus — 8A style
+• KD TB05-4 — Toyota / Lexus — 8A family
+• KD TB06-2+1 — Toyota — 8A style
+• KD TB06-3 — Toyota — 8A style
+• KD TB06-4 — Toyota — 8A style
+• KD TB19-3 — Toyota — Camry style
+• KD TB19 (NEW) — Toyota — Camry style
+• KD TB22-6 — TB 8A universal — exact vehicle style not confirmed
+• KD TB27-4 — Toyota — Camry style (tentative)
+• KD TB28-3 — Hyundai — 8A style
+• KD TB36-2 — Toyota / Lexus — 8A style
+• KD TB36-3 — Toyota / Lexus — 8A style
+• KD TB36-4 — Toyota / Lexus — 8A style
+• KD TB42-3 — Lexus — 8A style
+• KD TB42-4 — Lexus — 8A style
+• KD TB60-3 — Kia — 8A style
+• KD TB62-2 — Toyota — 8A style
+• KD TB62-3 — Toyota — 8A style
+• KD TIB01-3 — Toyota style
+• KD TIB01-4 — Toyota style
+• KD TIB01-5 — Toyota style
+• KD TIB02-4 (ONLY PCB) — Lexus style
+• KD TIB03-3 (SILVER GRAY) — Toyota style
+• KD TIB03-4 (SILVER GRAY) — Toyota style
+• KD TIB03-4 (NO SHELL) — Toyota style
+• KD TIB05-5 (NO SHELL) — Toyota / Lexus — 8A / 4D family
+• KD TIB06-2+1 — Toyota — 8A / 4D style
+• KD TIB06-3 — Toyota — 8A / 4D style
+• KD TIB06-4 — Toyota — 8A / 4D style
+• KD TIB07-6 (NO SHELL) — Toyota style
+• KD TIB36-3 — Toyota style
+• KD TIB36-4 — Toyota style
+• KD TIB42-3 — Lexus style
+• KD TIB42-4 — Lexus style
+• KD TIB67-3 — Subaru style
+• KD TIB67-4 — Subaru style
+• KD TIB71-4 (GLACIER BLUE) — Universal / Glacier Blue — exact vehicle not verified
+• KD TDB01-3 — Toyota — 4D style
+• KD TDB02 (NO SHELL) — Toyota / Lexus — 4D family
+• KD TDB03-3 (SILVER GRAY) — Toyota — 4D style
+• KD TDB03-4 (BLACK) — Toyota — 4D style
+• KD TDB03-4 (ONLY PCB) — Toyota — 4D style
+• KD TDB05 (NO SHELL) — Toyota — 4D style
+• KD TDB07-06 (NO SHELL) — Toyota — 4D style
+• KD TDB36-3 — Toyota — 4D style
+• KD TDB42-3 — Lexus — 4D style
+• KD مفتاح عادي بدرج
+• KD B
+• KD NB
+
+Xhorse — 37 صنف
+• Xhorse Toyota — 4 أزرار (XSTO01EN)
+• Xhorse Toyota XM38 — 4 أزرار (XTO03EN)
+• Xhorse Toyota — 5 أزرار (XSTO20EN)
+• Xhorse Hyundai — 3 أزرار (XZHY84EN)
+• Xhorse Hyundai / Kia PCB — 3 أزرار · PCB (XZKA81EN)
+• Xhorse Hyundai / Kia PCB — 4 أزرار · PCB (XZKA82EN)
+• Xhorse Hyundai / Kia PCB — 3 أزرار · PCB (XZKA83EN)
+• Xhorse Honda Civic — 4 أزرار (XZBT40EN)
+• Xhorse Honda — 5 أزرار (XZBT44EN)
+• Xhorse Honda — 4 أزرار (XZBT51EN)
+• Xhorse Volkswagen — 4 أزرار (XSGA80EN)
+• Xhorse Volkswagen MQB — 3 أزرار · بصمة (XSDM04EN)
+• Xhorse Audi — 4 أزرار (XSADJ1EN)
+• Xhorse Audi MLB — 3 أزرار · PCB (XSMA41EN)
+• Xhorse BMW — 3 أزرار (XSKF01EN)
+• Xhorse Nissan — 4 أزرار (XSNIS2EN)
+• Xhorse Jeep — 5 أزرار (XSJP01EN)
+• Xhorse Land Rover / Range Rover — 5 أزرار (XSLR01EN)
+• Xhorse Cadillac — 5 أزرار (XSCD01EN)
+• Xhorse Subaru — 4 أزرار (XSSBR0EN)
+• Xhorse Porsche — 4 أزرار (XSPS01EN)
+• Xhorse Porsche style — 4 أزرار (XSKF21EN)
+• Xhorse Mazda — 3 أزرار · PCB (XZMZD6EN)
+• Xhorse Chevrolet — 4 أزرار (XSCL01EN)
+• Xhorse Chevrolet Crystal style — 4 أزرار (XSCS00EN)
+• Xhorse Universal King Card — 4 أزرار (XSKC04EN)
+• Xhorse Universal Smart Remote — 3 أزرار (XSDFX1EN)
+• Xhorse Universal Smart Remote — 4 أزرار (XSDFX2EN)
+• Xhorse Universal Smart Remote — 4 أزرار (XSKF30EN)
+• Xhorse Universal Glossy Black — 3 أزرار (XSSC01EN)
+• Xhorse Universal Chrysler Style XM38 — 4 أزرار (XSCH01EN)
+• Xhorse Mercedes-Benz PCB — 4 أزرار (XNBZT1GL)
+• Xhorse Red
+• Xhorse Blue
+• Xhorse Purple
+• Xhorse XT27
+• Xhorse XT57
+
+Autel Universal — 5 صنف
+• Autel Smart Universal 3 Buttons
+• Autel Smart Universal 4 Buttons
+• Autel Smart Universal 5 Buttons
+• Autel Smart Universal 6 Buttons
+• Autel Smart Universal 7 Buttons
+
+Autel — 14 صنف
+• Autel Smart BMW 3 Buttons
+• Autel Smart BMW 4 Buttons
+• Autel Smart GM Cadillac 5 Buttons
+• Autel Smart Toyota 8A 4 Buttons
+• Autel Smart Toyota 8A 3 Buttons
+• Autel Smart VW 3 Buttons
+• Autel Smart Honda 4 Buttons
+• Autel Smart Hyundai 3 Buttons
+• Autel Smart Nissan 5 Buttons
+• Autel Smart Nissan 4 Buttons
+• Autel Smart Ford
+• Autel Smart Dodge
+• Autel Smart TYT
+• Autel AT100
+
+كفرات — 32 صنف
+• كفر هيونداي كبسة جانبية
+• كفر هيونداي موديل 1
+• كفر هيونداي موديل 2
+• كفر هيونداي موديل 3
+• كفر هيونداي قلاب موديل 1
+• كفر هيونداي قلاب موديل 2
+• كفر هيونداي قلاب موديل 3
+• كفر هيونداي بصمة
+• كفر كيا كبسة جانبية
+• كفر كيا موديل 1
+• كفر كيا موديل 2
+• كفر كيا موديل 3
+• كفر كيا قلاب موديل 1
+• كفر كيا قلاب موديل 2
+• كفر كيا قلاب موديل 3
+• كفر كيا بصمة
+• كفر كيا بصمة كادينزا
+• كفر كيا شكله
+• كفر مرسيدس شفط 1
+• كفر مرسيدس شفط 2
+• كفر مرسيدس شفط 3
+• كفر BMW دايموند
+• كفر BMW قبل الدايموند
+• كفر BMW EWS
+• كفر BMW CAS
+• كفر BMW FEM / BDC
+• كفر رانج روفر بصمة 1
+• كفر رانج روفر بصمة 2
+• كفر رانج روفر بصمة 3
+• كفر Chevrolet Cruze
+• كفر نانو خارجي
+• كفر معدن خارجي
+
+نواسخ — 4 صنف
+• ريموت ناسخ شكلة تردد 433
+• ريموت ناسخ قلاب تردد 433
+• ريموت ناسخ شكلة تردد 315
+• ريموت ناسخ قلاب تردد 315
+
+تفصيليات — 7 صنف
+• شعار مدور بلاستيك
+• شعار مدور معدني
+• شعار بيضاوي معدني
+• مفتاح عادي مع درج
+• شكلة مفتاح شعار
+• نصلة مفتاح بصمة
+• نصلة مفتاح قلاب
+
+تجميعات — 6 صنف
+• Maxell يابانية أصلية
+• Maxell يابانية تقليد
+• مفتاح منزلي
+• مفتاح موتور
+• مفتاح سيارة عادي
+• شكلة لوحة اسمية
+
+المجموع: 272 صنف
+KD: 167 صنف (164 أكواد كتالوج + KD B + KD NB + KD مفتاح عادي بدرج)

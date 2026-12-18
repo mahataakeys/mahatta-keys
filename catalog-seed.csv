@@ -1,0 +1,273 @@
+﻿id,name,kind,category,brand,model,code,notes,qty,cost
+kd-dz-zb15-3-no-shell,KD DZ-ZB15-3 (NO SHELL) — Volkswagen / Audi / Škoda / SEAT — VAG 5C style,detailed,KD,Volkswagen / Audi / Škoda / SEAT — VAG 5C style,ZB,DZ-ZB15-3 (NO SHELL),المجموعة: ZB,0,0
+kd-dz-zb15-4-no-shell,KD DZ-ZB15-4 (NO SHELL) — Volkswagen / Audi / Škoda / SEAT — VAG 5C style,detailed,KD,Volkswagen / Audi / Škoda / SEAT — VAG 5C style,ZB,DZ-ZB15-4 (NO SHELL),المجموعة: ZB,0,0
+kd-zb01-4,KD ZB01-4 — Audi,detailed,KD,Audi,ZB,ZB01-4,المجموعة: ZB,0,0
+kd-zb02-3,KD ZB02-3 — BMW,detailed,KD,BMW,ZB,ZB02-3,المجموعة: ZB,0,0
+kd-zb02-4,KD ZB02-4 — BMW,detailed,KD,BMW,ZB,ZB02-4,المجموعة: ZB,0,0
+kd-zb03-3,KD ZB03-3 — Nissan / Infiniti,detailed,KD,Nissan / Infiniti,ZB,ZB03-3,المجموعة: ZB,0,0
+kd-zb03-4,KD ZB03-4 — Nissan / Infiniti,detailed,KD,Nissan / Infiniti,ZB,ZB03-4,المجموعة: ZB,0,0
+kd-zb03-5,KD ZB03-5 — Nissan / Infiniti,detailed,KD,Nissan / Infiniti,ZB,ZB03-5,المجموعة: ZB,0,0
+kd-zb05-5,KD ZB05-5 — Cadillac / GM style — catalogue references conflict with Opel / Chevrolet,detailed,KD,Cadillac / GM style — catalogue references conflict with Opel / Chevrolet,ZB,ZB05-5,المجموعة: ZB,0,0
+kd-zb06-4,KD ZB06-4 — Unconfirmed — conflicting references (Suzuki / Ferrari / Alfa Romeo),detailed,KD,Universal,ZB,ZB06-4,المجموعة: ZB؛ التوافق/الموديل غير مؤكد ويجب التحقق منه قبل البرمجة.,0,0
+kd-zb07-5,KD ZB07-5 — Cadillac / GM,detailed,KD,Cadillac / GM,ZB,ZB07-5,المجموعة: ZB,0,0
+kd-zb08-3,KD ZB08-3 — Audi / Ford style,detailed,KD,Audi / Ford style,ZB,ZB08-3,المجموعة: ZB,0,0
+kd-zb08-4,KD ZB08-4 — Audi,detailed,KD,Audi,ZB,ZB08-4,المجموعة: ZB,0,0
+kd-zb09-ad-no-shell,KD ZB09 (AD) (NO SHELL) — Audi,detailed,KD,Audi,ZB,ZB09 (AD) (NO SHELL),المجموعة: ZB,0,0
+kd-zb10-2,KD ZB10-2 — Honda / Acura,detailed,KD,Honda / Acura,ZB,ZB10-2,المجموعة: ZB,0,0
+kd-zb10-3,KD ZB10-3 — Honda / Acura,detailed,KD,Honda / Acura,ZB,ZB10-3,المجموعة: ZB,0,0
+kd-zb10-4-slide-door,KD ZB10-4 (SLIDE DOOR) — Honda / Acura,detailed,KD,Honda / Acura,ZB,ZB10-4 (SLIDE DOOR),المجموعة: ZB,0,0
+kd-zb10-4-start,KD ZB10-4 (START) — Honda / Acura,detailed,KD,Honda / Acura,ZB,ZB10-4 (START),المجموعة: ZB,0,0
+kd-zb10-5,KD ZB10-5 — Honda / Acura,detailed,KD,Honda / Acura,ZB,ZB10-5,المجموعة: ZB,0,0
+kd-zb11-3-bz,KD ZB11-3 (BZ) — Mercedes-Benz,detailed,KD,Mercedes-Benz,ZB,ZB11-3 (BZ),المجموعة: ZB,0,0
+kd-zb12-3,KD ZB12-3 — Ford,detailed,KD,Ford,ZB,ZB12-3,المجموعة: ZB,0,0
+kd-zb12-4,KD ZB12-4 — Ford,detailed,KD,Ford,ZB,ZB12-4,المجموعة: ZB,0,0
+kd-zb13-no-shell,KD ZB13 (NO SHELL) — Ford — style association; verify,detailed,KD,Ford — style association; verify,ZB,ZB13 (NO SHELL),المجموعة: ZB,0,0
+kd-zb14-4,KD ZB14-4 — Acura,detailed,KD,Acura,ZB,ZB14-4,المجموعة: ZB,0,0
+kd-zb15-3,KD ZB15-3 — Volkswagen / Škoda / SEAT — VAG style,detailed,KD,Volkswagen / Škoda / SEAT — VAG style,ZB,ZB15-3,المجموعة: ZB,0,0
+kd-zb16-5,KD ZB16-5 — Alfa Romeo,detailed,KD,Alfa Romeo,ZB,ZB16-5,المجموعة: ZB,0,0
+kd-zb17-3,KD ZB17-3 — Volkswagen / Škoda / SEAT — MQB style,detailed,KD,Volkswagen / Škoda / SEAT — MQB style,ZB,ZB17-3,المجموعة: ZB,0,0
+kd-zb17-5-no-shell,KD ZB17-5 (NO SHELL) — Volkswagen / Škoda / SEAT — MQB style,detailed,KD,Volkswagen / Škoda / SEAT — MQB style,ZB,ZB17-5 (NO SHELL),المجموعة: ZB,0,0
+kd-zb18-5,KD ZB18-5 — Dodge / RAM,detailed,KD,Dodge / RAM,ZB,ZB18-5,المجموعة: ZB,0,0
+kd-zb19-new,KD ZB19 (NEW) — Porsche,detailed,KD,Porsche,ZB,ZB19 (NEW),المجموعة: ZB,0,0
+kd-zb19-3,KD ZB19-3 — Porsche,detailed,KD,Porsche,ZB,ZB19-3,المجموعة: ZB,0,0
+kd-zb21-4,KD ZB21-4 — Ford,detailed,KD,Ford,ZB,ZB21-4,المجموعة: ZB,0,0
+kd-zb21-5,KD ZB21-5 — Ford,detailed,KD,Ford,ZB,ZB21-5,المجموعة: ZB,0,0
+kd-zb22-3,KD ZB22-3 — Buick / GM,detailed,KD,Buick / GM,ZB,ZB22-3,المجموعة: ZB,0,0
+kd-zb22-4,KD ZB22-4 — Buick / GM,detailed,KD,Buick / GM,ZB,ZB22-4,المجموعة: ZB,0,0
+kd-zb22-5,KD ZB22-5 — Buick / GM,detailed,KD,Buick / GM,ZB,ZB22-5,المجموعة: ZB,0,0
+kd-zb23-no-shell,KD ZB23 (NO SHELL) — BMW,detailed,KD,BMW,ZB,ZB23 (NO SHELL),المجموعة: ZB,0,0
+kd-zb24-5,KD ZB24-5 — Jaguar / Land Rover,detailed,KD,Jaguar / Land Rover,ZB,ZB24-5,المجموعة: ZB,0,0
+kd-zb25-3-new,KD ZB25-3 (NEW) — Volkswagen / Škoda / SEAT — Golf 8 style,detailed,KD,Volkswagen / Škoda / SEAT — Golf 8 style,ZB,ZB25-3 (NEW),المجموعة: ZB,0,0
+kd-zb25-4-new,KD ZB25-4 (NEW) — Volkswagen / Škoda / SEAT,detailed,KD,Volkswagen / Škoda / SEAT,ZB,ZB25-4 (NEW),المجموعة: ZB,0,0
+kd-zb26-3,KD ZB26-3 — Audi,detailed,KD,Audi,ZB,ZB26-3,المجموعة: ZB,0,0
+kd-zb26-4,KD ZB26-4 — Audi,detailed,KD,Audi,ZB,ZB26-4,المجموعة: ZB,0,0
+kd-zb27-4,KD ZB27-4 — Chrysler,detailed,KD,Chrysler,ZB,ZB27-4,المجموعة: ZB,0,0
+kd-zb28-3,KD ZB28-3 — Hyundai / Kia,detailed,KD,Hyundai / Kia,ZB,ZB28-3,المجموعة: ZB,0,0
+kd-zb28-4,KD ZB28-4 — Hyundai / Kia,detailed,KD,Hyundai / Kia,ZB,ZB28-4,المجموعة: ZB,0,0
+kd-zb29-3,KD ZB29-3 — Mercedes-Benz,detailed,KD,Mercedes-Benz,ZB,ZB29-3,المجموعة: ZB,0,0
+kd-zb29-4,KD ZB29-4 — Mercedes-Benz,detailed,KD,Mercedes-Benz,ZB,ZB29-4,المجموعة: ZB,0,0
+kd-zb30-no-shell,KD ZB30 (NO SHELL) — Mercedes-Benz,detailed,KD,Mercedes-Benz,ZB,ZB30 (NO SHELL),المجموعة: ZB,0,0
+kd-zb31,KD ZB31 — Mercedes-Benz,detailed,KD,Mercedes-Benz,ZB,ZB31,المجموعة: ZB,0,0
+kd-zb32-4,KD ZB32-4 — Chevrolet,detailed,KD,Chevrolet,ZB,ZB32-4,المجموعة: ZB,0,0
+kd-zb33-3,KD ZB33-3 — Hyundai,detailed,KD,Hyundai,ZB,ZB33-3,المجموعة: ZB,0,0
+kd-zb33-3-no-shell,KD ZB33-3 (NO SHELL) — Hyundai,detailed,KD,Hyundai,ZB,ZB33-3 (NO SHELL),المجموعة: ZB,0,0
+kd-zb33-4,KD ZB33-4 — Hyundai,detailed,KD,Hyundai,ZB,ZB33-4,المجموعة: ZB,0,0
+kd-zb33-4-no-shell,KD ZB33-4 (NO SHELL) — Hyundai,detailed,KD,Hyundai,ZB,ZB33-4 (NO SHELL),المجموعة: ZB,0,0
+kd-zb34-5,KD ZB34-5 — Jeep / Chrysler / Dodge,detailed,KD,Jeep / Chrysler / Dodge,ZB,ZB34-5,المجموعة: ZB,0,0
+kd-zb35-2,KD ZB35-2 — Toyota,detailed,KD,Toyota,ZB,ZB35-2,المجموعة: ZB,0,0
+kd-zb35-3,KD ZB35-3 — Toyota,detailed,KD,Toyota,ZB,ZB35-3,المجموعة: ZB,0,0
+kd-zb35-4,KD ZB35-4 — Toyota,detailed,KD,Toyota,ZB,ZB35-4,المجموعة: ZB,0,0
+kd-zb35-5,KD ZB35-5 — Toyota,detailed,KD,Toyota,ZB,ZB35-5,المجموعة: ZB,0,0
+kd-zb35-5-ara,KD ZB35-5-ARA — Toyota,detailed,KD,Toyota,ZB,ZB35-5-ARA,المجموعة: ZB,0,0
+kd-zb36-2,KD ZB36-2 — Toyota,detailed,KD,Toyota,ZB,ZB36-2,المجموعة: ZB,0,0
+kd-zb36-3,KD ZB36-3 — Toyota,detailed,KD,Toyota,ZB,ZB36-3,المجموعة: ZB,0,0
+kd-zb36-4,KD ZB36-4 — Toyota,detailed,KD,Toyota,ZB,ZB36-4,المجموعة: ZB,0,0
+kd-zb37-3,KD ZB37-3 — Volkswagen — Passat style,detailed,KD,Volkswagen — Passat style,ZB,ZB37-3,المجموعة: ZB,0,0
+kd-zb39-4,KD ZB39-4 — Hyundai,detailed,KD,Hyundai,ZB,ZB39-4,المجموعة: ZB,0,0
+kd-zb40-4,KD ZB40-4 — Chrysler,detailed,KD,Chrysler,ZB,ZB40-4,المجموعة: ZB,0,0
+kd-zb41-4,KD ZB41-4 — Subaru,detailed,KD,Subaru,ZB,ZB41-4,المجموعة: ZB,0,0
+kd-zb42-3,KD ZB42-3 — Lexus,detailed,KD,Lexus,ZB,ZB42-3,المجموعة: ZB,0,0
+kd-zb42-4,KD ZB42-4 — Lexus,detailed,KD,Lexus,ZB,ZB42-4,المجموعة: ZB,0,0
+kd-zb44-3-no-shell,KD ZB44-3 (NO SHELL) — Mazda,detailed,KD,Mazda,ZB,ZB44-3 (NO SHELL),المجموعة: ZB,0,0
+kd-zb44-4-no-shell,KD ZB44-4 (NO SHELL) — Mazda,detailed,KD,Mazda,ZB,ZB44-4 (NO SHELL),المجموعة: ZB,0,0
+kd-zb44-5-no-shell,KD ZB44-5 (NO SHELL) — Mazda,detailed,KD,Mazda,ZB,ZB44-5 (NO SHELL),المجموعة: ZB,0,0
+kd-zb45-3-black,KD ZB45-3 (BLACK) — Geely,detailed,KD,Geely,ZB,ZB45-3 (BLACK),المجموعة: ZB,0,0
+kd-zb45-4-black,KD ZB45-4 (BLACK) — Geely,detailed,KD,Geely,ZB,ZB45-4 (BLACK),المجموعة: ZB,0,0
+kd-zb46-2,KD ZB46-2 — Honda,detailed,KD,Honda,ZB,ZB46-2,المجموعة: ZB,0,0
+kd-zb46-3-trunk,KD ZB46-3 (TRUNK) — Honda,detailed,KD,Honda,ZB,ZB46-3 (TRUNK),المجموعة: ZB,0,0
+kd-zb46-3-start,KD ZB46-3 (START) — Honda,detailed,KD,Honda,ZB,ZB46-3 (START),المجموعة: ZB,0,0
+kd-zb46-4-slide-door,KD ZB46-4 (SLIDE DOOR) — Honda,detailed,KD,Honda,ZB,ZB46-4 (SLIDE DOOR),المجموعة: ZB,0,0
+kd-zb46-4-start,KD ZB46-4 (START) — Honda,detailed,KD,Honda,ZB,ZB46-4 (START),المجموعة: ZB,0,0
+kd-zb46-5,KD ZB46-5 — Honda,detailed,KD,Honda,ZB,ZB46-5,المجموعة: ZB,0,0
+kd-zb46-6,KD ZB46-6 — Honda,detailed,KD,Honda,ZB,ZB46-6,المجموعة: ZB,0,0
+kd-zb47-3,KD ZB47-3 — Unconfirmed — universal / vehicle style not verified,detailed,KD,Universal,ZB,ZB47-3,المجموعة: ZB؛ التوافق/الموديل غير مؤكد ويجب التحقق منه قبل البرمجة.,0,0
+kd-zb50-2,KD ZB50-2 — Honda motorcycle,detailed,KD,Honda motorcycle,ZB,ZB50-2,المجموعة: ZB,0,0
+kd-zb51-3,KD ZB51-3 — Honda motorcycle,detailed,KD,Honda motorcycle,ZB,ZB51-3,المجموعة: ZB,0,0
+kd-zb61-4,KD ZB61-4 — Ferrari,detailed,KD,Ferrari,ZB,ZB61-4,المجموعة: ZB,0,0
+kd-zb63-2,KD ZB63-2 — Unconfirmed — universal / vehicle style not verified,detailed,KD,Universal,ZB,ZB63-2,المجموعة: ZB؛ التوافق/الموديل غير مؤكد ويجب التحقق منه قبل البرمجة.,0,0
+kd-zb63-3,KD ZB63-3 — Unconfirmed — universal / vehicle style not verified,detailed,KD,Universal,ZB,ZB63-3,المجموعة: ZB؛ التوافق/الموديل غير مؤكد ويجب التحقق منه قبل البرمجة.,0,0
+kd-zb64-4,KD ZB64-4 — Great Wall / Haval,detailed,KD,Great Wall / Haval,ZB,ZB64-4,المجموعة: ZB,0,0
+kd-zb65-3,KD ZB65-3 — Mitsubishi,detailed,KD,Mitsubishi,ZB,ZB65-3,المجموعة: ZB,0,0
+kd-zb65-4,KD ZB65-4 — Mitsubishi,detailed,KD,Mitsubishi,ZB,ZB65-4,المجموعة: ZB,0,0
+kd-zb66-3,KD ZB66-3 — Peugeot / Citroën — PSA style,detailed,KD,Peugeot / Citroën — PSA style,ZB,ZB66-3,المجموعة: ZB,0,0
+kd-zb68-4-no-shell,KD ZB68-4 (NO SHELL) — BYD,detailed,KD,BYD,ZB,ZB68-4 (NO SHELL),المجموعة: ZB,0,0
+kd-zb69-4-no-shell,KD ZB69-4 (NO SHELL) — Geely,detailed,KD,Geely,ZB,ZB69-4 (NO SHELL),المجموعة: ZB,0,0
+kd-zb71-4-amber-yellow,KD ZB71-4 (AMBER YELLOW) — Universal / supercar style — exact vehicle not verified,detailed,KD,Universal,ZB,ZB71-4 (AMBER YELLOW),المجموعة: ZB؛ التوافق/الموديل غير مؤكد ويجب التحقق منه قبل البرمجة.,0,0
+kd-zb72-4,KD ZB72-4 — Hyundai,detailed,KD,Hyundai,ZB,ZB72-4,المجموعة: ZB,0,0
+kd-zb72-5,KD ZB72-5 — Hyundai,detailed,KD,Hyundai,ZB,ZB72-5,المجموعة: ZB,0,0
+kd-zb72-6,KD ZB72-6 — Hyundai,detailed,KD,Hyundai,ZB,ZB72-6,المجموعة: ZB,0,0
+kd-zb72-7,KD ZB72-7 — Hyundai,detailed,KD,Hyundai,ZB,ZB72-7,المجموعة: ZB,0,0
+kd-zb72-7-no-shell,KD ZB72-7 (NO SHELL) — Hyundai,detailed,KD,Hyundai,ZB,ZB72-7 (NO SHELL),المجموعة: ZB,0,0
+kd-zb73-3,KD ZB73-3 — Hyundai,detailed,KD,Hyundai,ZB,ZB73-3,المجموعة: ZB,0,0
+kd-zb73-4,KD ZB73-4 — Hyundai,detailed,KD,Hyundai,ZB,ZB73-4,المجموعة: ZB,0,0
+kd-zb73-5,KD ZB73-5 — Hyundai,detailed,KD,Hyundai,ZB,ZB73-5,المجموعة: ZB,0,0
+kd-zb73-5-ara,KD ZB73-5-ARA — Hyundai,detailed,KD,Hyundai,ZB,ZB73-5-ARA,المجموعة: ZB,0,0
+kd-zb74-3,KD ZB74-3 — Porsche,detailed,KD,Porsche,ZB,ZB74-3,المجموعة: ZB,0,0
+kd-zb202-3,KD ZB202-3 — Volkswagen / VAG,detailed,KD,Volkswagen / VAG,ZB,ZB202-3,المجموعة: ZB,0,0
+kd-zb202-4,KD ZB202-4 — Volkswagen / VAG,detailed,KD,Volkswagen / VAG,ZB,ZB202-4,المجموعة: ZB,0,0
+kd-tb01-2,KD TB01-2 — Toyota / Lexus — 8A style,detailed,KD,Toyota / Lexus — 8A style,TP,TB01-2,المجموعة: TP,0,0
+kd-tb01-3,KD TB01-3 — Toyota / Lexus — 8A style,detailed,KD,Toyota / Lexus — 8A style,TP,TB01-3,المجموعة: TP,0,0
+kd-tb01-3-only-pcb,KD TB01-3 (ONLY PCB) — Toyota / Lexus — 8A style,detailed,KD,Toyota / Lexus — 8A style,TP,TB01-3 (ONLY PCB),المجموعة: TP,0,0
+kd-tb01-4,KD TB01-4 — Toyota / Lexus — 8A style,detailed,KD,Toyota / Lexus — 8A style,TP,TB01-4,المجموعة: TP,0,0
+kd-tb01-4-only-pcb,KD TB01-4 (ONLY PCB) — Toyota / Lexus — 8A style,detailed,KD,Toyota / Lexus — 8A style,TP,TB01-4 (ONLY PCB),المجموعة: TP,0,0
+kd-tb01-4-slide-door,KD TB01-4 (SLIDE DOOR) — Toyota / Lexus — 8A style,detailed,KD,Toyota / Lexus — 8A style,TP,TB01-4 (SLIDE DOOR),المجموعة: TP,0,0
+kd-tb01-5,KD TB01-5 — Toyota / Lexus — 8A style,detailed,KD,Toyota / Lexus — 8A style,TP,TB01-5,المجموعة: TP,0,0
+kd-tb01-5-only-pcb,KD TB01-5 (ONLY PCB) — Toyota / Lexus — 8A style,detailed,KD,Toyota / Lexus — 8A style,TP,TB01-5 (ONLY PCB),المجموعة: TP,0,0
+kd-tb01-6,KD TB01-6 — Toyota / Lexus — 8A style,detailed,KD,Toyota / Lexus — 8A style,TP,TB01-6,المجموعة: TP,0,0
+kd-tb01-6-only-pcb,KD TB01-6 (ONLY PCB) — Toyota / Lexus — 8A style,detailed,KD,Toyota / Lexus — 8A style,TP,TB01-6 (ONLY PCB),المجموعة: TP,0,0
+kd-tb01-6-new,KD TB01-6 (NEW) — Toyota / Lexus — 8A style,detailed,KD,Toyota / Lexus — 8A style,TP,TB01-6 (NEW),المجموعة: TP,0,0
+kd-tb02-3-only-pcb,KD TB02-3 (ONLY PCB) — Lexus — 8A style,detailed,KD,Lexus — 8A style,TP,TB02-3 (ONLY PCB),المجموعة: TP,0,0
+kd-tb02-4-only-pcb,KD TB02-4 (ONLY PCB) — Lexus — 8A style,detailed,KD,Lexus — 8A style,TP,TB02-4 (ONLY PCB),المجموعة: TP,0,0
+kd-tb05-4,KD TB05-4 — Toyota / Lexus — 8A family,detailed,KD,Toyota / Lexus — 8A family,TP,TB05-4,المجموعة: TP,0,0
+kd-tb06-2-1,KD TB06-2+1 — Toyota — 8A style,detailed,KD,Toyota — 8A style,TP,TB06-2+1,المجموعة: TP,0,0
+kd-tb06-3,KD TB06-3 — Toyota — 8A style,detailed,KD,Toyota — 8A style,TP,TB06-3,المجموعة: TP,0,0
+kd-tb06-4,KD TB06-4 — Toyota — 8A style,detailed,KD,Toyota — 8A style,TP,TB06-4,المجموعة: TP,0,0
+kd-tb19-3,KD TB19-3 — Toyota — Camry style,detailed,KD,Toyota — Camry style,TP,TB19-3,المجموعة: TP,0,0
+kd-tb19-new,KD TB19 (NEW) — Toyota — Camry style,detailed,KD,Toyota — Camry style,TP,TB19 (NEW),المجموعة: TP,0,0
+kd-tb22-6,KD TB22-6 — TB 8A universal — exact vehicle style not confirmed,detailed,KD,TB 8A universal — exact vehicle style not confirmed,TP,TB22-6,المجموعة: TP,0,0
+kd-tb27-4,KD TB27-4 — Toyota — Camry style (tentative),detailed,KD,Toyota — Camry style (tentative),TP,TB27-4,المجموعة: TP,0,0
+kd-tb28-3,KD TB28-3 — Hyundai — 8A style,detailed,KD,Hyundai — 8A style,TP,TB28-3,المجموعة: TP,0,0
+kd-tb36-2,KD TB36-2 — Toyota / Lexus — 8A style,detailed,KD,Toyota / Lexus — 8A style,TP,TB36-2,المجموعة: TP,0,0
+kd-tb36-3,KD TB36-3 — Toyota / Lexus — 8A style,detailed,KD,Toyota / Lexus — 8A style,TP,TB36-3,المجموعة: TP,0,0
+kd-tb36-4,KD TB36-4 — Toyota / Lexus — 8A style,detailed,KD,Toyota / Lexus — 8A style,TP,TB36-4,المجموعة: TP,0,0
+kd-tb42-3,KD TB42-3 — Lexus — 8A style,detailed,KD,Lexus — 8A style,TP,TB42-3,المجموعة: TP,0,0
+kd-tb42-4,KD TB42-4 — Lexus — 8A style,detailed,KD,Lexus — 8A style,TP,TB42-4,المجموعة: TP,0,0
+kd-tb60-3,KD TB60-3 — Kia — 8A style,detailed,KD,Kia — 8A style,TP,TB60-3,المجموعة: TP,0,0
+kd-tb62-2,KD TB62-2 — Toyota — 8A style,detailed,KD,Toyota — 8A style,TP,TB62-2,المجموعة: TP,0,0
+kd-tb62-3,KD TB62-3 — Toyota — 8A style,detailed,KD,Toyota — 8A style,TP,TB62-3,المجموعة: TP,0,0
+kd-tib01-3,KD TIB01-3 — Toyota style,detailed,KD,Toyota style,TIP,TIB01-3,المجموعة: TIP,0,0
+kd-tib01-4,KD TIB01-4 — Toyota style,detailed,KD,Toyota style,TIP,TIB01-4,المجموعة: TIP,0,0
+kd-tib01-5,KD TIB01-5 — Toyota style,detailed,KD,Toyota style,TIP,TIB01-5,المجموعة: TIP,0,0
+kd-tib02-4-only-pcb,KD TIB02-4 (ONLY PCB) — Lexus style,detailed,KD,Lexus style,TIP,TIB02-4 (ONLY PCB),المجموعة: TIP,0,0
+kd-tib03-3-silver-gray,KD TIB03-3 (SILVER GRAY) — Toyota style,detailed,KD,Toyota style,TIP,TIB03-3 (SILVER GRAY),المجموعة: TIP,0,0
+kd-tib03-4-silver-gray,KD TIB03-4 (SILVER GRAY) — Toyota style,detailed,KD,Toyota style,TIP,TIB03-4 (SILVER GRAY),المجموعة: TIP,0,0
+kd-tib03-4-no-shell,KD TIB03-4 (NO SHELL) — Toyota style,detailed,KD,Toyota style,TIP,TIB03-4 (NO SHELL),المجموعة: TIP,0,0
+kd-tib05-5-no-shell,KD TIB05-5 (NO SHELL) — Toyota / Lexus — 8A / 4D family,detailed,KD,Toyota / Lexus — 8A / 4D family,TIP,TIB05-5 (NO SHELL),المجموعة: TIP,0,0
+kd-tib06-2-1,KD TIB06-2+1 — Toyota — 8A / 4D style,detailed,KD,Toyota — 8A / 4D style,TIP,TIB06-2+1,المجموعة: TIP,0,0
+kd-tib06-3,KD TIB06-3 — Toyota — 8A / 4D style,detailed,KD,Toyota — 8A / 4D style,TIP,TIB06-3,المجموعة: TIP,0,0
+kd-tib06-4,KD TIB06-4 — Toyota — 8A / 4D style,detailed,KD,Toyota — 8A / 4D style,TIP,TIB06-4,المجموعة: TIP,0,0
+kd-tib07-6-no-shell,KD TIB07-6 (NO SHELL) — Toyota style,detailed,KD,Toyota style,TIP,TIB07-6 (NO SHELL),المجموعة: TIP,0,0
+kd-tib36-3,KD TIB36-3 — Toyota style,detailed,KD,Toyota style,TIP,TIB36-3,المجموعة: TIP,0,0
+kd-tib36-4,KD TIB36-4 — Toyota style,detailed,KD,Toyota style,TIP,TIB36-4,المجموعة: TIP,0,0
+kd-tib42-3,KD TIB42-3 — Lexus style,detailed,KD,Lexus style,TIP,TIB42-3,المجموعة: TIP,0,0
+kd-tib42-4,KD TIB42-4 — Lexus style,detailed,KD,Lexus style,TIP,TIB42-4,المجموعة: TIP,0,0
+kd-tib67-3,KD TIB67-3 — Subaru style,detailed,KD,Subaru style,TIP,TIB67-3,المجموعة: TIP,0,0
+kd-tib67-4,KD TIB67-4 — Subaru style,detailed,KD,Subaru style,TIP,TIB67-4,المجموعة: TIP,0,0
+kd-tib71-4-glacier-blue,KD TIB71-4 (GLACIER BLUE) — Universal / Glacier Blue — exact vehicle not verified,detailed,KD,Universal,TIP,TIB71-4 (GLACIER BLUE),المجموعة: TIP؛ التوافق/الموديل غير مؤكد ويجب التحقق منه قبل البرمجة.,0,0
+kd-tdb01-3,KD TDB01-3 — Toyota — 4D style,detailed,KD,Toyota — 4D style,TDP,TDB01-3,المجموعة: TDP,0,0
+kd-tdb02-no-shell,KD TDB02 (NO SHELL) — Toyota / Lexus — 4D family,detailed,KD,Toyota / Lexus — 4D family,TDP,TDB02 (NO SHELL),المجموعة: TDP,0,0
+kd-tdb03-3-silver-gray,KD TDB03-3 (SILVER GRAY) — Toyota — 4D style,detailed,KD,Toyota — 4D style,TDP,TDB03-3 (SILVER GRAY),المجموعة: TDP,0,0
+kd-tdb03-4-black,KD TDB03-4 (BLACK) — Toyota — 4D style,detailed,KD,Toyota — 4D style,TDP,TDB03-4 (BLACK),المجموعة: TDP,0,0
+kd-tdb03-4-only-pcb,KD TDB03-4 (ONLY PCB) — Toyota — 4D style,detailed,KD,Toyota — 4D style,TDP,TDB03-4 (ONLY PCB),المجموعة: TDP,0,0
+kd-tdb05-no-shell,KD TDB05 (NO SHELL) — Toyota — 4D style,detailed,KD,Toyota — 4D style,TDP,TDB05 (NO SHELL),المجموعة: TDP,0,0
+kd-tdb07-06-no-shell,KD TDB07-06 (NO SHELL) — Toyota — 4D style,detailed,KD,Toyota — 4D style,TDP,TDB07-06 (NO SHELL),المجموعة: TDP,0,0
+kd-tdb36-3,KD TDB36-3 — Toyota — 4D style,detailed,KD,Toyota — 4D style,TDP,TDB36-3,المجموعة: TDP,0,0
+kd-tdb42-3,KD TDB42-3 — Lexus — 4D style,detailed,KD,Lexus — 4D style,TDP,TDB42-3,المجموعة: TDP,0,0
+kd-normal-drawer,KD مفتاح عادي بدرج,detailed,KD,,,,مفتاح عادي مع درج,0,0
+kd-b,KD B,aggregate,KD,,,,,0,0
+kd-nb,KD NB,aggregate,KD,,,,,0,0
+xh-xsto01en,Xhorse Toyota — 4 أزرار (XSTO01EN),detailed,Xhorse,Toyota,,XSTO01EN,4 أزرار,0,0
+xh-xto03en,Xhorse Toyota XM38 — 4 أزرار (XTO03EN),detailed,Xhorse,Toyota XM38,,XTO03EN,4 أزرار,0,0
+xh-xsto20en,Xhorse Toyota — 5 أزرار (XSTO20EN),detailed,Xhorse,Toyota,,XSTO20EN,5 أزرار,0,0
+xh-xzhy84en,Xhorse Hyundai — 3 أزرار (XZHY84EN),detailed,Xhorse,Hyundai,,XZHY84EN,3 أزرار,0,0
+xh-xzka81en,Xhorse Hyundai / Kia PCB — 3 أزرار · PCB (XZKA81EN),detailed,Xhorse,Hyundai / Kia PCB,,XZKA81EN,3 أزرار · PCB,0,0
+xh-xzka82en,Xhorse Hyundai / Kia PCB — 4 أزرار · PCB (XZKA82EN),detailed,Xhorse,Hyundai / Kia PCB,,XZKA82EN,4 أزرار · PCB,0,0
+xh-xzka83en,Xhorse Hyundai / Kia PCB — 3 أزرار · PCB (XZKA83EN),detailed,Xhorse,Hyundai / Kia PCB,,XZKA83EN,3 أزرار · PCB,0,0
+xh-xzbt40en,Xhorse Honda Civic — 4 أزرار (XZBT40EN),detailed,Xhorse,Honda Civic,,XZBT40EN,4 أزرار,0,0
+xh-xzbt44en,Xhorse Honda — 5 أزرار (XZBT44EN),detailed,Xhorse,Honda,,XZBT44EN,5 أزرار,0,0
+xh-xzbt51en,Xhorse Honda — 4 أزرار (XZBT51EN),detailed,Xhorse,Honda,,XZBT51EN,4 أزرار,0,0
+xh-xsga80en,Xhorse Volkswagen — 4 أزرار (XSGA80EN),detailed,Xhorse,Volkswagen,,XSGA80EN,4 أزرار,0,0
+xh-xsdm04en,Xhorse Volkswagen MQB — 3 أزرار · بصمة (XSDM04EN),detailed,Xhorse,Volkswagen MQB,,XSDM04EN,3 أزرار · بصمة,0,0
+xh-xsadj1en,Xhorse Audi — 4 أزرار (XSADJ1EN),detailed,Xhorse,Audi,,XSADJ1EN,4 أزرار,0,0
+xh-xsma41en,Xhorse Audi MLB — 3 أزرار · PCB (XSMA41EN),detailed,Xhorse,Audi MLB,,XSMA41EN,3 أزرار · PCB,0,0
+xh-xskf01en,Xhorse BMW — 3 أزرار (XSKF01EN),detailed,Xhorse,BMW,,XSKF01EN,3 أزرار,0,0
+xh-xsnis2en,Xhorse Nissan — 4 أزرار (XSNIS2EN),detailed,Xhorse,Nissan,,XSNIS2EN,4 أزرار,0,0
+xh-xsjp01en,Xhorse Jeep — 5 أزرار (XSJP01EN),detailed,Xhorse,Jeep,,XSJP01EN,5 أزرار,0,0
+xh-xslr01en,Xhorse Land Rover / Range Rover — 5 أزرار (XSLR01EN),detailed,Xhorse,Land Rover / Range Rover,,XSLR01EN,5 أزرار,0,0
+xh-xscd01en,Xhorse Cadillac — 5 أزرار (XSCD01EN),detailed,Xhorse,Cadillac,,XSCD01EN,5 أزرار,0,0
+xh-xssbr0en,Xhorse Subaru — 4 أزرار (XSSBR0EN),detailed,Xhorse,Subaru,,XSSBR0EN,4 أزرار,0,0
+xh-xsps01en,Xhorse Porsche — 4 أزرار (XSPS01EN),detailed,Xhorse,Porsche,,XSPS01EN,4 أزرار,0,0
+xh-xskf21en,Xhorse Porsche style — 4 أزرار (XSKF21EN),detailed,Xhorse,Porsche style,,XSKF21EN,4 أزرار,0,0
+xh-xzmzd6en,Xhorse Mazda — 3 أزرار · PCB (XZMZD6EN),detailed,Xhorse,Mazda,,XZMZD6EN,3 أزرار · PCB,0,0
+xh-xscl01en,Xhorse Chevrolet — 4 أزرار (XSCL01EN),detailed,Xhorse,Chevrolet,,XSCL01EN,4 أزرار,0,0
+xh-xscs00en,Xhorse Chevrolet Crystal style — 4 أزرار (XSCS00EN),detailed,Xhorse,Chevrolet Crystal style,,XSCS00EN,4 أزرار,0,0
+xh-xskc04en,Xhorse Universal King Card — 4 أزرار (XSKC04EN),detailed,Xhorse,Universal King Card,,XSKC04EN,4 أزرار,0,0
+xh-xsdfx1en,Xhorse Universal Smart Remote — 3 أزرار (XSDFX1EN),detailed,Xhorse,Universal Smart Remote,,XSDFX1EN,3 أزرار,0,0
+xh-xsdfx2en,Xhorse Universal Smart Remote — 4 أزرار (XSDFX2EN),detailed,Xhorse,Universal Smart Remote,,XSDFX2EN,4 أزرار,0,0
+xh-xskf30en,Xhorse Universal Smart Remote — 4 أزرار (XSKF30EN),detailed,Xhorse,Universal Smart Remote,,XSKF30EN,4 أزرار,0,0
+xh-xssc01en,Xhorse Universal Glossy Black — 3 أزرار (XSSC01EN),detailed,Xhorse,Universal Glossy Black,,XSSC01EN,3 أزرار,0,0
+xh-xsch01en,Xhorse Universal Chrysler Style XM38 — 4 أزرار (XSCH01EN),detailed,Xhorse,Universal Chrysler Style XM38,,XSCH01EN,4 أزرار,0,0
+xh-xnbzt1gl,Xhorse Mercedes-Benz PCB — 4 أزرار (XNBZT1GL),detailed,Xhorse,Mercedes-Benz,,XNBZT1GL,PCB,0,0
+xh-xhorse-red,Xhorse Red,detailed,Xhorse,,,,,0,0
+xh-xhorse-blue,Xhorse Blue,detailed,Xhorse,,,,,0,0
+xh-xhorse-purple,Xhorse Purple,detailed,Xhorse,,,,,0,0
+xh-xhorse-xt27,Xhorse XT27,detailed,Xhorse,,,,,0,0
+xh-xhorse-xt57,Xhorse XT57,detailed,Xhorse,,,,,0,0
+autel-universal-3,Autel Smart Universal 3 Buttons,detailed,Autel Universal,Universal,3 Buttons,UNI3,,0,0
+autel-universal-4,Autel Smart Universal 4 Buttons,detailed,Autel Universal,Universal,4 Buttons,UNI4,,0,0
+autel-universal-5,Autel Smart Universal 5 Buttons,detailed,Autel Universal,Universal,5 Buttons,UNI5,,0,0
+autel-universal-6,Autel Smart Universal 6 Buttons,detailed,Autel Universal,Universal,6 Buttons,UNI6,,0,0
+autel-bmw-3,Autel Smart BMW 3 Buttons,detailed,Autel,BMW,,,3 أزرار,0,0
+autel-bmw-4,Autel Smart BMW 4 Buttons,detailed,Autel,BMW,,,4 أزرار,0,0
+autel-gm-cadillac-5,Autel Smart GM Cadillac 5 Buttons,detailed,Autel,GM / Cadillac,,,5 أزرار,0,0
+autel-toyota-8a-4,Autel Smart Toyota 8A 4 Buttons,detailed,Autel,Toyota,,,8A · 4 أزرار,0,0
+autel-toyota-8a-3,Autel Smart Toyota 8A 3 Buttons,detailed,Autel,Toyota,,,8A · 3 أزرار,0,0
+autel-vw-3,Autel Smart VW 3 Buttons,detailed,Autel,Volkswagen,,,3 أزرار,0,0
+autel-honda-4,Autel Smart Honda 4 Buttons,detailed,Autel,Honda,,,4 أزرار,0,0
+autel-hyundai-3,Autel Smart Hyundai 3 Buttons,detailed,Autel,Hyundai,,,3 أزرار,0,0
+autel-nissan-5,Autel Smart Nissan 5 Buttons,detailed,Autel,Nissan,,,5 أزرار,0,0
+autel-nissan-4,Autel Smart Nissan 4 Buttons,detailed,Autel,Nissan,,,4 أزرار,0,0
+autel-ford,Autel Smart Ford,detailed,Autel,Ford,,,,0,0
+autel-dodge,Autel Smart Dodge,detailed,Autel,Dodge,,,,0,0
+autel-tyt,Autel Smart TYT,detailed,Autel,Toyota,,,,0,0
+autel-at100,Autel AT100,detailed,Autel,,,AT100,,0,0
+hyundai-side-button,كفر هيونداي كبسة جانبية,detailed,كفرات,هيونداي,كبسة جانبية,,,0,0
+hyundai-model-1,كفر هيونداي موديل 1,detailed,كفرات,هيونداي,موديل 1,,,0,0
+hyundai-model-2,كفر هيونداي موديل 2,detailed,كفرات,هيونداي,موديل 2,,,0,0
+hyundai-model-3,كفر هيونداي موديل 3,detailed,كفرات,هيونداي,موديل 3,,,0,0
+hyundai-flip-1,كفر هيونداي قلاب موديل 1,detailed,كفرات,هيونداي,قلاب موديل 1,,,0,0
+hyundai-flip-2,كفر هيونداي قلاب موديل 2,detailed,كفرات,هيونداي,قلاب موديل 2,,,0,0
+hyundai-flip-3,كفر هيونداي قلاب موديل 3,detailed,كفرات,هيونداي,قلاب موديل 3,,,0,0
+hyundai-smart-cover,كفر هيونداي بصمة,detailed,كفرات,هيونداي,بصمة,,,0,0
+kia-side-button,كفر كيا كبسة جانبية,detailed,كفرات,كيا,كبسة جانبية,,,0,0
+kia-model-1,كفر كيا موديل 1,detailed,كفرات,كيا,موديل 1,,,0,0
+kia-model-2,كفر كيا موديل 2,detailed,كفرات,كيا,موديل 2,,,0,0
+kia-model-3,كفر كيا موديل 3,detailed,كفرات,كيا,موديل 3,,,0,0
+kia-flip-1,كفر كيا قلاب موديل 1,detailed,كفرات,كيا,قلاب موديل 1,,,0,0
+kia-flip-2,كفر كيا قلاب موديل 2,detailed,كفرات,كيا,قلاب موديل 2,,,0,0
+kia-flip-3,كفر كيا قلاب موديل 3,detailed,كفرات,كيا,قلاب موديل 3,,,0,0
+kia-smart-cover,كفر كيا بصمة,detailed,كفرات,كيا,بصمة,,,0,0
+kia-cadenza-smart-cover,كفر كيا بصمة كادينزا,detailed,كفرات,كيا,كادينزا,,,0,0
+kia-shape-cover,كفر كيا شكله,detailed,كفرات,كيا,شكله,,,0,0
+mercedes-suction-1,كفر مرسيدس شفط 1,detailed,كفرات,مرسيدس,شفط 1,,,0,0
+mercedes-suction-2,كفر مرسيدس شفط 2,detailed,كفرات,مرسيدس,شفط 2,,,0,0
+mercedes-suction-3,كفر مرسيدس شفط 3,detailed,كفرات,مرسيدس,شفط 3,,,0,0
+bmw-cover-diamond,كفر BMW دايموند,detailed,كفرات,BMW,دايموند,,,0,0
+bmw-cover-pre-diamond,كفر BMW قبل الدايموند,detailed,كفرات,BMW,قبل الدايموند,,,0,0
+bmw-cover-ews,كفر BMW EWS,detailed,كفرات,BMW,EWS,,,0,0
+bmw-cover-cas,كفر BMW CAS,detailed,كفرات,BMW,CAS,,,0,0
+bmw-cover-fem-bdc,كفر BMW FEM / BDC,detailed,كفرات,BMW,FEM / BDC,,,0,0
+range-rover-smart-1,كفر رانج روفر بصمة 1,detailed,كفرات,Range Rover,بصمة 1,,,0,0
+range-rover-smart-2,كفر رانج روفر بصمة 2,detailed,كفرات,Range Rover,بصمة 2,,,0,0
+range-rover-smart-3,كفر رانج روفر بصمة 3,detailed,كفرات,Range Rover,بصمة 3,,,0,0
+chevrolet-cruze-cover,كفر Chevrolet Cruze,detailed,كفرات,Chevrolet,Cruze,,,0,0
+nano-cover,كفر نانو خارجي,detailed,كفرات,,نانو خارجي,,,0,0
+metal-cover,كفر معدن خارجي,detailed,كفرات,,معدن خارجي,,,0,0
+copier-shaped-433,ريموت ناسخ شكلة تردد 433,detailed,نواسخ,,,,,0,0
+copier-flip-433,ريموت ناسخ قلاب تردد 433,detailed,نواسخ,,,,,0,0
+copier-shaped-315,ريموت ناسخ شكلة تردد 315,detailed,نواسخ,,,,,0,0
+copier-flip-315,ريموت ناسخ قلاب تردد 315,detailed,نواسخ,,,,,0,0
+detail-logo-round-plastic,شعار مدور بلاستيك,detailed,تفصيليات,,,,,0,0
+detail-logo-round-metal,شعار مدور معدني,detailed,تفصيليات,,,,,0,0
+detail-logo-oval-metal,شعار بيضاوي معدني,detailed,تفصيليات,,,,,0,0
+detail-normal-key-drawer,مفتاح عادي مع درج,detailed,تفصيليات,,,,,0,0
+detail-logo-key-shell,شكلة مفتاح شعار,detailed,تفصيليات,,,,,0,0
+detail-blade-smart,نصلة مفتاح بصمة,detailed,تفصيليات,,,,,0,0
+detail-blade-flip,نصلة مفتاح قلاب,detailed,تفصيليات,,,,,0,0
+aggregate-maxell-original,Maxell يابانية أصلية,aggregate,تجميعات,,,,,0,0
+aggregate-maxell-imitation,Maxell يابانية تقليد,aggregate,تجميعات,,,,,0,0
+aggregate-house-key,مفتاح منزلي,aggregate,تجميعات,,,,,0,0
+aggregate-motor-key,مفتاح موتور,aggregate,تجميعات,,,,,0,0
+aggregate-ordinary-car-key,مفتاح سيارة عادي,aggregate,تجميعات,,,,,0,0
+aggregate-name-plate,شكلة لوحة اسمية,aggregate,تجميعات,,,,,0,0
+autel-universal-7,Autel Smart Universal 7 Buttons,detailed,Autel Universal,Universal,Universal,,7 أزرار,0,0
